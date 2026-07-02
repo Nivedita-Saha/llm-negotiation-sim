@@ -25,3 +25,4 @@ for entry in transcript:
 
 filepath = sim.save()
 print(f"Transcript saved to: {filepath}")
+print("Final reputations:", sim.final_reputations())
